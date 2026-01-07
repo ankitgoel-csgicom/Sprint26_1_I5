@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprint Report - Customer India 26.1 I1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="ASC.png" alt="ASC Logo" class="header-logo">
+            <h1>🚀 Sprint Report</h1>
+            <h2>Customer India – 26.1 I5</h2>
+            <div class="dates">
+                <strong>Sprint Start:</strong> 24/Dec/25 | <strong>Sprint End:</strong> 07/Jan/26
+            </div>
+        </div>
+
+        <div class="slide-navigation">
+            <button class="nav-btn active" onclick="showSlide(1)">📊 Sprint Stats</button>
+            <button class="nav-btn" onclick="showSlide(2)">📈 Burndown Chart</button>
+            <button class="nav-btn" onclick="showSlide(3)">🔄 Defects Moved</button>
+            <button class="nav-btn" onclick="showSlide(4)">⚡ Velocity Chart</button>
+            <button class="nav-btn" onclick="showSlide(5)">📉 Trends</button>
+            <button class="nav-btn" onclick="showSlide(6)">📝 Major Stories</button>
+            <button class="nav-btn" onclick="showSlide(7)">🏆 Wall of Fame</button>
+        </div>
+
+        <!-- Slide 1: Sprint Stats -->
+        <div class="slide active" id="slide1">
+            <div class="card">
+                <div class="card-header">📊 Sprint Statistics</div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">Initial Commitment</div>
+                        <div class="stat-value">24 SP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Reserved Points</div>
+                        <div class="stat-value">3 SP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Final Commitment</div>
+                        <div class="stat-value">24 SP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Delivered</div>
+                        <div class="stat-value">17 SP</div>
+                    </div>
+                </div>
+
+                <div class="summary-box">
+                    <strong>🎯 Delivery Success Rate: 70.83%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="deliveryProgress" style="width: 70.83%">
+                        17/24 Story Points Delivered
+                    </div>
+                </div>
+
+                <div class="defect-section">
+                    <h3 style="margin-bottom: 15px; color: var(--text-primary);">🔧 Efforts on Defect Triaging/Fixing</h3>
+                    <div class="defect-grid">
+                        <div class="defect-item">
+                            <span class="defect-label">Production Defects</span>
+                            <span class="defect-count">6</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">Defects Moved to Others</span>
+                            <span class="defect-count">5</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">Development Defects</span>
+                            <span class="defect-count">2</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">Deployments</span>
+                            <span class="defect-count">1</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">Service Requests</span>
+                            <span class="defect-count">2</span>
+                        </div>
+                        <div class="defect-item">
+                            <span class="defect-label">WAF/Watcher Defects</span>
+                            <span class="defect-count">0</span>
+                        </div>
+                    </div>
+                    <div style="margin-top: 20px; padding: 15px; background: white; border-radius: 10px;">
+                        <p style="font-size: 1.1rem;"><strong>📝 Note:</strong> CNS deployment in STG3 to resolve <a href="https://jira.csgicorp.com/browse/PD-1420128" target="_blank" style="color: var(--primary-color);">PD-1420128</a></p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; padding: 25px; background: var(--light); border-radius: 15px;">
+                    <h3 style="margin-bottom: 15px;">📊 Sprint Commitment Analysis</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        Total increase: <span class="badge badge-info">0 Story Points</span><br>
+                        Reserved points: <span class="badge badge-warning">3 Story Points</span><br>
+                        <strong>Final commitment: <span class="badge badge-success">24 Story Points</span></strong>
+                    </p>
+                </div>
+
+                <div style="margin-top: 20px; padding: 25px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 15px; color: white;">
+                    <h3 style="margin-bottom: 15px;">🔄 Carryover Items</h3>
+                    <p style="font-size: 1.1rem; line-height: 2;">
+                        <strong>Total: 7 Story Points</strong> carried over for Development and Testing<br>
+                        • <a href="https://jira.csgicorp.com/browse/PD-1418943" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">PD-1418943</a> | <a href="https://jira.csgicorp.com/browse/PD-1406512" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">PD-1406512</a> - Development (3 SP)<br>
+                        • <a href="https://jira.csgicorp.com/browse/ASCCUS-3945" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">ASCCUS-3945</a> - Testing (1 SP)<br>
+                        • <a href="https://jira.csgicorp.com/browse/ASCCUS-3939" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">ASCCUS-3939</a> - Testing (2 SP)<br>
+                        • <a href="https://jira.csgicorp.com/browse/ASCCUS-3938" target="_blank" style="color: #ffd700; text-decoration: none; font-weight: 600;">ASCCUS-3938</a> - Testing (1 SP)
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Burndown Chart -->
+        <div class="slide" id="slide2">
+            <div class="card">
+                <div class="card-header">📈 Burndown Chart</div>
+                
+                <div class="image-container" style="text-align: center;">
+                    <img src="Burndown26.1.I5.png" alt="Burndown Chart - Sprint 26.1 I5" class="uploaded-image" style="display: block;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Defects Moved to Others -->
+        <div class="slide" id="slide3">
+            <div class="card">
+                <div class="card-header">🔄 Items Moved to Other Teams After Triage</div>
+                
+                <div class="image-container" style="text-align: center;">
+                    <img src="DefectMovedToOthers26.1.I5.png" alt="Defects Moved to Other Teams - Sprint 26.1 I5" class="uploaded-image" style="display: block;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Velocity Chart -->
+        <div class="slide" id="slide4">
+            <div class="card">
+                <div class="card-header">⚡ Velocity Chart - Sprint 26.1 (I1-I5)</div>
+                
+                <div style="overflow-x: auto; margin: 20px 0;">
+                    <table class="velocity-table">
+                        <thead>
+                            <tr>
+                                <th>Sprint</th>
+                                <th>Actual Committed</th>
+                                <th>Actual Delivered</th>
+                                <th>Planned Capacity</th>
+                                <th>Estimated Capacity</th>
+                                <th>Est vs Committed %</th>
+                                <th>Delivery Rate</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>26.1 I1</strong></td>
+                                <td>31</td>
+                                <td>30</td>
+                                <td>29</td>
+                                <td>34</td>
+                                <td class="negative">-8.82%</td>
+                                <td class="excellent">96.77%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.1 I2</strong></td>
+                                <td>38</td>
+                                <td>36</td>
+                                <td>29</td>
+                                <td>34</td>
+                                <td class="positive">+11.76%</td>
+                                <td class="excellent">94.74%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.1 I3</strong></td>
+                                <td>33</td>
+                                <td>30</td>
+                                <td>30</td>
+                                <td>36</td>
+                                <td class="negative">-8.33%</td>
+                                <td class="good">90.91%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.1 I4</strong></td>
+                                <td>32</td>
+                                <td>28</td>
+                                <td>29</td>
+                                <td>34</td>
+                                <td class="negative">-5.88%</td>
+                                <td class="warning">87.50%</td>
+                            </tr>
+                            <tr class="current-sprint">
+                                <td><strong>26.1 I5</strong></td>
+                                <td>24</td>
+                                <td>17</td>
+                                <td>17</td>
+                                <td>20</td>
+                                <td class="positive">+20.00%</td>
+                                <td class="alert">70.83%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 30px 0;">
+                    <div style="padding: 20px; background: var(--light); border-radius: 15px;">
+                        <h3 style="margin-bottom: 15px; color: var(--text-primary);">📊 Visual Velocity Trend</h3>
+                        <div class="bar-chart">
+                            <div class="bar-item">
+                                <div class="bar-label">I1</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 96.77%; background: #10b981;">30/31</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I2</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 94.74%; background: #10b981;">36/38</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I3</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 90.91%; background: #3b82f6;">30/33</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I4</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 87.50%; background: #f59e0b;">28/32</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I5</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 70.83%; background: #ef4444;">17/24</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="padding: 20px; background: var(--light); border-radius: 15px;">
+                        <h3 style="margin-bottom: 15px; color: var(--text-primary);">📈 Story Points Delivered</h3>
+                        <div class="bar-chart">
+                            <div class="bar-item">
+                                <div class="bar-label">I1</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 78.95%; background: #667eea;">30 SP</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I2</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 94.74%; background: #667eea;">36 SP</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I3</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 78.95%; background: #667eea;">30 SP</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I4</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 73.68%; background: #667eea;">28 SP</div>
+                                </div>
+                            </div>
+                            <div class="bar-item">
+                                <div class="bar-label">I5</div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 44.74%; background: #667eea;">17 SP</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; padding: 25px; background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); border-radius: 15px; color: white; text-align: center;">
+                    <h3 style="margin-bottom: 10px;">⚠️ Current Sprint Insight</h3>
+                    <p style="font-size: 1.2rem;">Sprint I5 shows significant decline with 70.83% delivery rate. The team delivered 17 out of 24 committed story points with 7 SP carried over.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Velocity Trends -->
+        <div class="slide" id="slide5">
+            <div class="card">
+                <div class="card-header">📉 Velocity and Delivery Performance Trends for 26.1</div>
+                
+                <div style="overflow-x: auto; margin: 20px 0;">
+                    <table class="velocity-table">
+                        <thead>
+                            <tr>
+                                <th>Sprint</th>
+                                <th>Velocity Average (SP)</th>
+                                <th>Delivery Performance</th>
+                                <th>Trend</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>26.1 I1</strong></td>
+                                <td>30</td>
+                                <td class="excellent">97%</td>
+                                <td>🟢 Excellent</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.1 I2</strong></td>
+                                <td>33</td>
+                                <td class="excellent">95%</td>
+                                <td>🟢 Excellent</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.1 I3</strong></td>
+                                <td>32</td>
+                                <td class="good">91%</td>
+                                <td>🟡 Good</td>
+                            </tr>
+                            <tr>
+                                <td><strong>26.1 I4</strong></td>
+                                <td>31</td>
+                                <td class="warning">88%</td>
+                                <td>🟠 Declining</td>
+                            </tr>
+                            <tr class="current-sprint">
+                                <td><strong>26.1 I5</strong></td>
+                                <td>29</td>
+                                <td class="alert">71%</td>
+                                <td>🔴 Concerning</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 30px 0;">
+                    <div style="padding: 25px; background: var(--light); border-radius: 15px;">
+                        <h3 style="margin-bottom: 15px; color: var(--text-primary);">📊 Velocity Trend Analysis</h3>
+                        <div class="trend-chart">
+                            <div style="display: flex; align-items: flex-end; height: 200px; gap: 15px; padding: 20px; background: white; border-radius: 10px;">
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 90%; background: linear-gradient(180deg, #10b981, #059669); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #10b981;">30</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I1</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 100%; background: linear-gradient(180deg, #10b981, #059669); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #10b981;">33</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I2</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 97%; background: linear-gradient(180deg, #3b82f6, #2563eb); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #3b82f6;">32</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I3</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 94%; background: linear-gradient(180deg, #f59e0b, #d97706); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #f59e0b;">31</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I4</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 88%; background: linear-gradient(180deg, #ef4444, #dc2626); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #ef4444;">29</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="padding: 25px; background: var(--light); border-radius: 15px;">
+                        <h3 style="margin-bottom: 15px; color: var(--text-primary);">📉 Delivery Performance Trend</h3>
+                        <div class="trend-chart">
+                            <div style="display: flex; align-items: flex-end; height: 200px; gap: 15px; padding: 20px; background: white; border-radius: 10px;">
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 97%; background: linear-gradient(180deg, #10b981, #059669); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #10b981; font-size: 0.85rem;">97%</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I1</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 95%; background: linear-gradient(180deg, #10b981, #059669); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #10b981; font-size: 0.85rem;">95%</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I2</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 91%; background: linear-gradient(180deg, #3b82f6, #2563eb); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #3b82f6; font-size: 0.85rem;">91%</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I3</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 88%; background: linear-gradient(180deg, #f59e0b, #d97706); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #f59e0b; font-size: 0.85rem;">88%</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I4</span>
+                                </div>
+                                <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                                    <div style="width: 100%; height: 71%; background: linear-gradient(180deg, #ef4444, #dc2626); border-radius: 8px 8px 0 0; position: relative;">
+                                        <span style="position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #ef4444; font-size: 0.85rem;">71%</span>
+                                    </div>
+                                    <span style="margin-top: 10px; font-size: 0.9rem; font-weight: 600;">I5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px; padding: 30px; background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); border-radius: 15px; color: white;">
+                    <h3 style="margin-bottom: 20px; text-align: center;">🔮 Declining Velocity Prediction & Analysis</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div style="background: rgba(255, 255, 255, 0.15); padding: 20px; border-radius: 10px;">
+                            <h4 style="margin-bottom: 10px;">📊 Key Observations</h4>
+                            <ul style="line-height: 2; font-size: 1.05rem;">
+                                <li>📉 Velocity dropped from 33 (I2) to 29 (I5) - <strong>12% decline</strong></li>
+                                <li>📉 Delivery rate dropped from 97% (I1) to 71% (I5) - <strong>26% decline</strong></li>
+                                <li>⚠️ Consistent downward trend since I2 peak</li>
+                                <li>🔴 I5 shows lowest performance in 26.1 release</li>
+                            </ul>
+                        </div>
+                        <div style="background: rgba(255, 255, 255, 0.15); padding: 20px; border-radius: 10px;">
+                            <h4 style="margin-bottom: 10px;">🎯 Potential Root Causes</h4>
+                            <ul style="line-height: 2; font-size: 1.05rem;">
+                                <li>🔧 Increased production defect load (6 PDs + 2 SRs)</li>
+                                <li>📅 Holiday season impact (Dec 24 - Jan 7)</li>
+                                <li>🏗️ Complex features (ASCFTR-10019, 10526) taking longer</li>
+                                <li>👥 Team capacity/availability constraints</li>
+                                <li>🔄 7 SP carried over indicating incomplete work</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div style="margin-top: 20px; padding: 20px; background: rgba(255, 255, 255, 0.2); border-radius: 10px; text-align: center;">
+                        <h4 style="margin-bottom: 10px;">⚡ Recommended Actions</h4>
+                        <p style="font-size: 1.1rem; line-height: 1.8;">
+                            <strong>1.</strong> Review sprint commitment strategy<br>
+                            <strong>2.</strong> Address defect triaging efficiency<br>
+                            <strong>3.</strong> Improve estimation accuracy for complex features<br>
+                            <strong>4.</strong> Focus on completing carryover items in next sprint<br>
+                            <strong>5.</strong> Re-engage team in AI tools and automation
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Major Stories -->
+        <div class="slide" id="slide6">
+            <div class="card">
+                <div class="card-header">📝 Major Work Items Covered</div>
+                
+                <h3 style="margin: 20px 0 15px 0; color: var(--primary-color);">🚨 Major Production Defects</h3>
+                <ul class="story-list">
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/PD-1419524" target="_blank" class="story-link">
+                            🔗 PD-1419524
+                        </a>
+                        <div class="story-desc">Workbench failures with missing pricing plans</div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/PD-1418425" target="_blank" class="story-link">
+                            🔗 PD-1418425
+                        </a>
+                        <div class="story-desc">Invoice Dispute issue</div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/PD-1418943" target="_blank" class="story-link">
+                            🔗 PD-1418943
+                        </a>
+                        <div class="story-desc">Telenor workflow defect</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over - Development (3 SP combined with PD-1406512)</span>
+                        </div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/PD-1406512" target="_blank" class="story-link">
+                            🔗 PD-1406512
+                        </a>
+                        <div class="story-desc">M1 workflow defect</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over - Development (3 SP combined with PD-1418943)</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <h3 style="margin: 30px 0 15px 0; color: var(--secondary-color);">🎯 Major Features for Telenor</h3>
+                <ul class="story-list">
+                    <li class="story-item">
+                        <div class="story-link" style="color: var(--secondary-color); cursor: default;">
+                            ⭐ ASCFTR-10019: Multiple Service Addresses on Customer
+                        </div>
+                        <div class="story-desc">Major changes related to Quote, UBS and tax APIs</div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/ASCCUS-3945" target="_blank" class="story-link">
+                            🔗 ASCCUS-3945
+                        </a>
+                        <div class="story-desc">ASCFTR-10019 - Multiple Service Addresses implementation</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over - Testing (1 SP)</span>
+                        </div>
+                    </li>
+                    <li class="story-item">
+                        <div class="story-link" style="color: var(--secondary-color); cursor: default;">
+                            ⭐ ASCFTR-10526: Inventory Cost Price + Additional Metadata
+                        </div>
+                        <div class="story-desc">Feature completed and touchpoint events cancelled</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-success">✅ Completed</span>
+                        </div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/ASCCUS-3939" target="_blank" class="story-link">
+                            🔗 ASCCUS-3939
+                        </a>
+                        <div class="story-desc">ASCFTR-10526 - Inventory Cost Price implementation</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over - Testing (2 SP)</span>
+                        </div>
+                    </li>
+                    <li class="story-item">
+                        <a href="https://jira.csgicorp.com/browse/ASCCUS-3938" target="_blank" class="story-link">
+                            🔗 ASCCUS-3938
+                        </a>
+                        <div class="story-desc">ASCFTR-10526 - Additional Metadata implementation</div>
+                        <div style="margin-top: 10px;">
+                            <span class="badge badge-warning">⚠️ Carried Over - Testing (1 SP)</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div style="margin-top: 30px; padding: 25px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 15px; color: white;">
+                    <h3 style="margin-bottom: 15px;">📊 Sprint Summary</h3>
+                    <div style="font-size: 1.1rem; line-height: 1.8;">
+                        <strong>✅ Completed:</strong> ASCFTR-10526 Inventory Cost Price feature<br>
+                        <strong>🔄 In Progress:</strong> ASCFTR-10019 Multiple Service Addresses<br>
+                        <strong>⚠️ Carried Over:</strong> 4 items (7 SP total) for Development and Testing<br>
+                        <strong>🐛 Defects:</strong> 6 Production Defects, 2 Service Requests handled
+                    </div>
+                </div>
+                </div>
+            </div>
+
+        <!-- Slide 7: Wall of Fame -->
+        <div class="slide" id="slide7">
+            <div class="wall-of-fame">
+                <div class="fame-header">
+                    🏆 Wall of Fame 🏆
+            </div>
+                
+                <div class="fame-grid">
+                    <div class="fame-card">
+                        <span class="fame-emoji">🔧</span>
+                        <div class="fame-text">
+                            Special thanks to <span class="highlight">Nikhil</span> for fixing <span class="highlight">ASCFTR-10019</span> issues related to <span class="highlight">SubscriberService and Product datalake entities</span>! Complex problem solving at its finest! 💻
+                        </div>
+                </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🔍</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Pavan</span> for fixing and <span class="highlight">deep diving on workbench failures</span> with missing pricing plans! Excellent debugging and resolution! 🎯
+                </div>
+            </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🧪</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Suraj</span> for <span class="highlight">experimenting with multiple solutions</span> for case defect! Innovation through experimentation! 🔬
+                        </div>
+            </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">⚡</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Ambika</span> for working on <span class="highlight">UBS and finishing it on time</span>! Excellent execution under pressure! 💪
+                        </div>
+            </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🎯</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Nikhil</span> for working on <span class="highlight">Quote and tax APIs</span>! Critical components delivered successfully! 🚀
+                        </div>
+        </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🛡️</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Suraj</span> for an <span class="highlight">effective defect triaging in I5</span>! Keeping the backlog organized and prioritized! 📋
+                        </div>
+        </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🏅</span>
+                        <div class="fame-text">
+                            Thanks to <span class="highlight">everyone</span> for quickly working on <span class="highlight">Telenor and M1 workflow defects</span>! Team collaboration and rapid response! 🤝
+                        </div>
+                </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">🌟</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Harshita, Pravar and Parthiban</span> for <span class="highlight">supporting the team and stepping in where needed</span>! True team players! 💎
+            </div>
+        </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">✅</span>
+                        <div class="fame-text">
+                            Kudos to <span class="highlight">Harshita, Pravar and Parthiban</span> for <span class="highlight">finishing 3 feature E2E in I5</span>! Complete end-to-end ownership! 🎊
+                        </div>
+            </div>
+
+                    <div class="fame-card">
+                        <span class="fame-emoji">📈</span>
+                        <div class="fame-text">
+                            Happy to see <span class="highlight">Pravar's growth</span>, from DDs to PDs to stories and now <span class="highlight">completed E2E</span>! Excellent career progression! 🌱
+                        </div>
+                </div>
+
+                    <div class="fame-card" style="background: linear-gradient(135deg, rgba(239, 68, 68, 0.3), rgba(220, 38, 38, 0.3)); border: 3px solid #ef4444;">
+                        <span class="fame-emoji">🤖</span>
+                        <div class="fame-text">
+                            <strong style="color: #ffd700; font-size: 1.2rem;">⚠️ AI Corner</strong><br><br>
+                            <span class="highlight">Everyone became passive users. Need attention here.</span><br><br>
+                            Let's re-engage with AI tools and automation to boost productivity! 🚀
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 50px; text-align: center; font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);">
+                    <p>✨ Keep up the amazing work, Team! ✨</p>
+                    <p style="margin-top: 15px; font-size: 2rem;">🎉 🎊 🎈 🎆 ✨</p>
+                </div>
+                </div>
+        </div>
+
+        <div class="footer">
+            <p>Sprint Report Generated for Customer India – 26.1 I5</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Sprint Period: 24/Dec/25 - 07/Jan/26</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
